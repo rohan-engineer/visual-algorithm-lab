@@ -1,0 +1,378 @@
+{
+  "quantization": [
+    {
+      "method": "Uniform",
+      "k": 4,
+      "psnr_db": 10.39,
+      "ssim_score": 0.5257,
+      "rmse": 77.06,
+      "runtime_ms": 219.37
+    },
+    {
+      "method": "Median-Cut",
+      "k": 4,
+      "psnr_db": 16.7,
+      "ssim_score": 0.8446,
+      "rmse": 37.28,
+      "runtime_ms": 137.63
+    },
+    {
+      "method": "K-Means",
+      "k": 4,
+      "psnr_db": 17.9,
+      "ssim_score": 0.8588,
+      "rmse": 32.46,
+      "runtime_ms": 113.85
+    },
+    {
+      "method": "Uniform",
+      "k": 8,
+      "psnr_db": 10.39,
+      "ssim_score": 0.5257,
+      "rmse": 77.06,
+      "runtime_ms": 231.93
+    },
+    {
+      "method": "Median-Cut",
+      "k": 8,
+      "psnr_db": 20.29,
+      "ssim_score": 0.8787,
+      "rmse": 24.67,
+      "runtime_ms": 253.61
+    },
+    {
+      "method": "K-Means",
+      "k": 8,
+      "psnr_db": 20.63,
+      "ssim_score": 0.9014,
+      "rmse": 23.72,
+      "runtime_ms": 275.6
+    },
+    {
+      "method": "Uniform",
+      "k": 16,
+      "psnr_db": 15.54,
+      "ssim_score": 0.7198,
+      "rmse": 42.6,
+      "runtime_ms": 348.76
+    },
+    {
+      "method": "Median-Cut",
+      "k": 16,
+      "psnr_db": 25.61,
+      "ssim_score": 0.9221,
+      "rmse": 13.37,
+      "runtime_ms": 492.3
+    },
+    {
+      "method": "K-Means",
+      "k": 16,
+      "psnr_db": 28.17,
+      "ssim_score": 0.9443,
+      "rmse": 9.96,
+      "runtime_ms": 489.34
+    },
+    {
+      "method": "Uniform",
+      "k": 32,
+      "psnr_db": 15.54,
+      "ssim_score": 0.7198,
+      "rmse": 42.6,
+      "runtime_ms": 230.28
+    },
+    {
+      "method": "Median-Cut",
+      "k": 32,
+      "psnr_db": 29.98,
+      "ssim_score": 0.9301,
+      "rmse": 8.09,
+      "runtime_ms": 850.81
+    },
+    {
+      "method": "K-Means",
+      "k": 32,
+      "psnr_db": 29.96,
+      "ssim_score": 0.9429,
+      "rmse": 8.1,
+      "runtime_ms": 940.47
+    }
+  ],
+  "routing": [
+    {
+      "pair": "S06->S13",
+      "algorithm": "Dijkstra (Time-Optimal)",
+      "path": [
+        "S06",
+        "S07",
+        "S14",
+        "S04",
+        "S12",
+        "S13"
+      ],
+      "lines": [
+        "Amber",
+        "Amber",
+        "Violet",
+        "Emerald",
+        "Violet"
+      ],
+      "travel_minutes": 16.5,
+      "transfers": 3,
+      "generalized_cost": 16.5,
+      "nodes_expanded": 29
+    },
+    {
+      "pair": "S06->S13",
+      "algorithm": "A* (Euclidean Heuristic)",
+      "path": [
+        "S06",
+        "S07",
+        "S14",
+        "S04",
+        "S12",
+        "S13"
+      ],
+      "lines": [
+        "Amber",
+        "Amber",
+        "Violet",
+        "Emerald",
+        "Violet"
+      ],
+      "travel_minutes": 16.5,
+      "transfers": 3,
+      "generalized_cost": 16.5,
+      "nodes_expanded": 24
+    },
+    {
+      "pair": "S06->S13",
+      "algorithm": "Transfer-Aware (penalty=7m)",
+      "path": [
+        "S06",
+        "S02",
+        "S10",
+        "S11",
+        "S15",
+        "S12",
+        "S13"
+      ],
+      "lines": [
+        "Emerald",
+        "Emerald",
+        "Violet",
+        "Violet",
+        "Violet",
+        "Violet"
+      ],
+      "travel_minutes": 21.3,
+      "transfers": 1,
+      "generalized_cost": 28.3,
+      "nodes_expanded": 30
+    },
+    {
+      "pair": "S01->S16",
+      "algorithm": "Dijkstra (Time-Optimal)",
+      "path": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S16"
+      ],
+      "lines": [
+        "Blue",
+        "Blue",
+        "Blue",
+        "Blue",
+        "Blue"
+      ],
+      "travel_minutes": 18.5,
+      "transfers": 0,
+      "generalized_cost": 18.5,
+      "nodes_expanded": 30
+    },
+    {
+      "pair": "S01->S16",
+      "algorithm": "A* (Euclidean Heuristic)",
+      "path": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S16"
+      ],
+      "lines": [
+        "Blue",
+        "Blue",
+        "Blue",
+        "Blue",
+        "Blue"
+      ],
+      "travel_minutes": 18.5,
+      "transfers": 0,
+      "generalized_cost": 18.5,
+      "nodes_expanded": 26
+    },
+    {
+      "pair": "S01->S16",
+      "algorithm": "Transfer-Aware (penalty=7m)",
+      "path": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S16"
+      ],
+      "lines": [
+        "Blue",
+        "Blue",
+        "Blue",
+        "Blue",
+        "Blue"
+      ],
+      "travel_minutes": 18.5,
+      "transfers": 0,
+      "generalized_cost": 18.5,
+      "nodes_expanded": 16
+    },
+    {
+      "pair": "S10->S09",
+      "algorithm": "Dijkstra (Time-Optimal)",
+      "path": [
+        "S10",
+        "S11",
+        "S03",
+        "S04",
+        "S08",
+        "S09"
+      ],
+      "lines": [
+        "Violet",
+        "Emerald",
+        "Blue",
+        "Emerald",
+        "Amber"
+      ],
+      "travel_minutes": 18.5,
+      "transfers": 4,
+      "generalized_cost": 18.5,
+      "nodes_expanded": 30
+    },
+    {
+      "pair": "S10->S09",
+      "algorithm": "A* (Euclidean Heuristic)",
+      "path": [
+        "S10",
+        "S11",
+        "S03",
+        "S04",
+        "S08",
+        "S09"
+      ],
+      "lines": [
+        "Violet",
+        "Emerald",
+        "Blue",
+        "Emerald",
+        "Amber"
+      ],
+      "travel_minutes": 18.5,
+      "transfers": 4,
+      "generalized_cost": 18.5,
+      "nodes_expanded": 25
+    },
+    {
+      "pair": "S10->S09",
+      "algorithm": "Transfer-Aware (penalty=7m)",
+      "path": [
+        "S10",
+        "S02",
+        "S06",
+        "S07",
+        "S14",
+        "S08",
+        "S09"
+      ],
+      "lines": [
+        "Emerald",
+        "Emerald",
+        "Amber",
+        "Amber",
+        "Amber",
+        "Amber"
+      ],
+      "travel_minutes": 20.9,
+      "transfers": 1,
+      "generalized_cost": 27.9,
+      "nodes_expanded": 28
+    },
+    {
+      "pair": "S02->S13",
+      "algorithm": "Dijkstra (Time-Optimal)",
+      "path": [
+        "S02",
+        "S03",
+        "S04",
+        "S12",
+        "S13"
+      ],
+      "lines": [
+        "Blue",
+        "Blue",
+        "Emerald",
+        "Violet"
+      ],
+      "travel_minutes": 15.5,
+      "transfers": 2,
+      "generalized_cost": 15.5,
+      "nodes_expanded": 29
+    },
+    {
+      "pair": "S02->S13",
+      "algorithm": "A* (Euclidean Heuristic)",
+      "path": [
+        "S02",
+        "S03",
+        "S04",
+        "S12",
+        "S13"
+      ],
+      "lines": [
+        "Blue",
+        "Blue",
+        "Emerald",
+        "Violet"
+      ],
+      "travel_minutes": 15.5,
+      "transfers": 2,
+      "generalized_cost": 15.5,
+      "nodes_expanded": 22
+    },
+    {
+      "pair": "S02->S13",
+      "algorithm": "Transfer-Aware (penalty=7m)",
+      "path": [
+        "S02",
+        "S10",
+        "S11",
+        "S15",
+        "S12",
+        "S13"
+      ],
+      "lines": [
+        "Emerald",
+        "Violet",
+        "Violet",
+        "Violet",
+        "Violet"
+      ],
+      "travel_minutes": 17.3,
+      "transfers": 1,
+      "generalized_cost": 24.3,
+      "nodes_expanded": 27
+    }
+  ]
+}
